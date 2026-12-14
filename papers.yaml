@@ -49,6 +49,7 @@ papers:
     conference:
       name: "<oral>Oral Presentation</oral> at R2RL Workshop at CoRL 2026"
     highlighted: true
+    strong: true
     mp4: true
     description: >-
       VETO is a reward-supervised world model that verifies proposed actions before they are reinforced, fitting latent dynamics and rewards with supervised regression to rule out poor proposals early. It accelerates RL fine-tuning in simulation and improves pre-trained policies on real robots, including 55% vs. 25% unguided success on a bimanual pencil-case task and 85% vs. 50% for Critic-BoN on a Franka dish-rack task.
@@ -127,6 +128,7 @@ papers:
       - name: code
         href: 'https://github.com/geyan21/flex-pi'
     highlighted: true
+    strong: true
     mp4: true
     description: >-
       Flex-π is a 6B-parameter world-action model that jointly denoises RGB, 3D geometry, and object-centric semantics into a shared latent space. It achieves flexible inference modes with a single checkpoint, enabling speed–accuracy tradeoffs from 60ms action-only inference to 193ms full joint generation. Demonstrated on contact-rich, sub-millimeter precision bimanual manipulation tasks on a YAM workcell.
@@ -285,6 +287,7 @@ papers:
       - name: arxiv
         href: https://arxiv.org/abs/2603.02115
     highlighted: true
+    strong: true
     nogif: false
     mp4: true
     description: >-
@@ -419,6 +422,7 @@ papers:
       - name: website
         href: 'https://rewind-reward.github.io/'
     highlighted: true
+    strong: true
     nogif: false
     mp4: true
     description: ReWiND enables sample-efficient adaptation to new tasks by training a language-conditioned reward model and policy from a small set of demonstrations to learn new tasks without additional per-task demonstrations. We beat baselines by 2X in simulation and improve real-world pre-trained policies by 5X in just 1 hour.
@@ -465,6 +469,7 @@ papers:
       - name: website
         href: 'https://hamster-robot.github.io/'
     highlighted: true
+    strong: true
     nogif: false
     mp4: true
     description: We propose a Hierarchical VLA architecture, HAMSTER, which can enable robotic manipulation with semantic, visual, and geometric generalization after being trained on easy to collect, off-domain data. 
