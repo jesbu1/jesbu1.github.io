@@ -196,7 +196,7 @@ papers:
       - name: Max Simchowitz
         href: https://msimchowitz.github.io/
         star2: true
-    highlighted: true
+    highlighted: false
     conference:
       name: "ICML 2026"
     nogif: true
@@ -383,7 +383,7 @@ papers:
         href: https://arxiv.org/abs/2505.20455
       - name: website
         href: 'https://liralab.usc.edu/handretrieval/'
-    highlighted: true
+    highlighted: false
     nogif: false
     mp4: true
     description: We introduce HAND, a simple and time-efficient method for teaching robots manipulation tasks through human hand demonstrations.
@@ -523,7 +523,7 @@ papers:
     description: >-
       We propose to use Vision-Language Models (VLMs) to generate preferences for RLHF instead of humans.
       We call this RL-VLM-F, and we demonstrate that RL-VLM-F allows agents to learn arbitrary new tasks from VLMs without any human feedback.
-    highlighted: true
+    highlighted: false
     nogif: true
     links: 
       - name: arXiv
@@ -628,7 +628,7 @@ papers:
       the task. We utilize VLMs to reward robots based on the given
       demonstration or description, and show that our method can learn a variety
       of tasks from a single task specification.
-    highlighted: true
+    highlighted: false
     mp4: true
   - name: boss
     title:
