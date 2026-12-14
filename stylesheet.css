@@ -115,6 +115,13 @@ img {
   justify-content: center;
 }
 
+/* Strong-highlighted key papers: yellow tint background */
+.strongPaper {
+  background-color: #ffffd0;
+  border-radius: 15px;
+  padding: 12px;
+}
+
 hr {
   border: 0;
   height: 1px;
