@@ -48,11 +48,14 @@ papers:
         star2: true
     conference:
       name: "<oral>Oral Presentation</oral> at R2RL Workshop at CoRL 2026"
+    links:
+      - name: website
+        href: 'https://weirdlabuw.github.io/veto/'
     highlighted: true
     strong: true
     mp4: true
     description: >-
-      VETO is a reward-supervised world model that verifies proposed actions before they are reinforced, fitting latent dynamics and rewards with supervised regression to rule out poor proposals early. It accelerates RL fine-tuning in simulation and improves pre-trained policies on real robots, including 55% vs. 25% unguided success on a bimanual pencil-case task and 85% vs. 50% for Critic-BoN on a Franka dish-rack task.
+      VETO is a reward-supervised world model that verifies proposed actions before they are reinforced, fitting latent dynamics and rewards with supervised regression to rule out poor proposals early. It accelerates RL fine-tuning in simulation and improves pre-trained policies on real robots, including 55% vs. 25% unguided success on a bimanual pencil-case task and 85% vs. 50% for Q-BoN on a Franka dish-rack task.
   - name: dna
     title:
       name: >-
