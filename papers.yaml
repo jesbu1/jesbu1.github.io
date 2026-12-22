@@ -6,37 +6,61 @@ papers:
       link: https://allenai.github.io/ToyBlocks/
     authors:
       - name: Naman Shah
+        href: 'https://www.namanshah.net/'
         star: true
       - name: Yejin Kim
+        href: 'https://yejin-kim.com/'
         star: true
       - name: Rohun Tripathi
+        href: 'http://rohun-tripathi.github.io/'
         star: true
       - name: Sumeet Batra
+        href: 'https://sumeetbatra.github.io'
         star: true
       - name: Xinyu Zhang
+        href: 'https://mlzxy.github.io/'
       - name: Tobias Jülg
+        href: 'https://tobiasjuelg.de/'
       - name: Jason Lee
+        href: 'https://jasonlee328.github.io/'
       - name: Jordi Salvador
+        href: 'https://github.com/jordis-ai2'
       - name: Stone Tao
+        href: 'https://www.stoneztao.com/'
       - name: Yichen Wei
+        href: 'https://www.weiyichen.me/'
       - name: Alvaro Herrasti
       - name: Harikrishnan Seetharaman
+        href: 'https://harikrishnan06082k.github.io/'
       - name: Rose Hendrix
+        href: 'https://rosehendrix.com/'
       - name: Benned Hedegaard
+        href: 'https://cs.brown.edu/people/grad/bhedegaa/'
       - name: Dongwon Son
+        href: 'https://dongwon-son.github.io/'
       - name: Wilbert Pumacay
+        href: 'https://wpumacay.github.io/'
       - name: Yiqing Xu
+        href: 'https://eeching.github.io/'
       - name: Winson Han
+        href: 'https://www.winsonhan.com/'
       - name: Haibo Zhao
+        href: 'https://codemasterzhao.github.io/haiboz/'
       - name: Eli VanderBilt
+        href: 'https://www.elivanderbilt.com/'
       - name: Arth Shukla
+        href: 'https://arth.website/'
       - name: Cornelius Braun
+        href: 'https://github.com/cornelius-braun'
       - name: Yi Ru Wang
+        href: 'https://helen9975.github.io/'
       - name: Ge Yan
         href: 'https://geyan21.github.io/'
       - me: true
       - name: Max Argus
+        href: 'http://maxargus.com/'
       - name: Florian Shkurti
+        href: 'http://www.cs.utoronto.ca/~florian/'
       - name: Dieter Fox
         href: 'https://homes.cs.washington.edu/~fox/'
     conference:
