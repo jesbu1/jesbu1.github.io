@@ -1,4 +1,55 @@
 papers:
+  - name: toyblocks
+    title:
+      name: >-
+        ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation
+      link: https://allenai.github.io/ToyBlocks/
+    authors:
+      - name: Naman Shah
+        star: true
+      - name: Yejin Kim
+        star: true
+      - name: Rohun Tripathi
+        star: true
+      - name: Sumeet Batra
+        star: true
+      - name: Xinyu Zhang
+      - name: Tobias Jülg
+      - name: Jason Lee
+      - name: Jordi Salvador
+      - name: Stone Tao
+      - name: Yichen Wei
+      - name: Alvaro Herrasti
+      - name: Harikrishnan Seetharaman
+      - name: Rose Hendrix
+      - name: Benned Hedegaard
+      - name: Dongwon Son
+      - name: Wilbert Pumacay
+      - name: Yiqing Xu
+      - name: Winson Han
+      - name: Haibo Zhao
+      - name: Eli VanderBilt
+      - name: Arth Shukla
+      - name: Cornelius Braun
+      - name: Yi Ru Wang
+      - name: Ge Yan
+        href: 'https://geyan21.github.io/'
+      - me: true
+      - name: Max Argus
+      - name: Florian Shkurti
+      - name: Dieter Fox
+        href: 'https://homes.cs.washington.edu/~fox/'
+    conference:
+      name: 'Preprint, 2026'
+    links:
+      - name: website
+        href: 'https://allenai.github.io/ToyBlocks/'
+      - name: arxiv
+        href: 'https://arxiv.org/abs/2612.27334'
+    highlighted: false
+    nogif: true
+    description: >-
+      ToyBlocks is a simulation framework for contact-rich, non-prehensile manipulation of semantically annotated blocks, where one symbolic task specification drives data generation, policy training, and evaluation. It generates verified long-horizon demonstrations without teleoperation — over a million in the released dataset — and evaluates policies with predicate-based measures of success and partial progress, so parts of the task space can be withheld by construction and hierarchical policies can be diagnosed level by level. Five studies probe VLA generalization, failure attribution, frontier-model planning, world models, and zero-shot sim-to-real transfer; all code, data, models, and training recipes are released.
   - name: boost
     title:
       name: >-
